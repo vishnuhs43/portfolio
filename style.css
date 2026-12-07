@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header,footer {
+  background-color: black;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav {
+  width: 85%;
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+
+.bg-red {
+  background-color: red;
+}
+
+.bg-green {
+  background-color: green;
+}
+
+.title-div h2 {
+  color: #f8f9fa;
+}
+
+.title-div h2 span, .profile-div .prof-details h2 span,.profile-div .prof-details .second-p{
+  color: #5a189a;
+}
+
+
+
+.nav-div{
+    display: flex;
+    align-items: center;
+}
+.nav-div ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.nav-div ul li a{
+
+    color: #f8f9fa;
+    text-decoration: none;
+}
+
+.nav-div ul li a:hover{
+    color: #5a189a;
+}
+
+main{
+
+  background-color: #e4d9ff;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-div{
+
+  display: grid;
+  grid-template-columns: 50% 50%;
+  width: 85%;
+  margin: 20px 0px;
+  align-items: center;
+}
+
+.profile-div .prof-details .first-p{
+  font-size: 60px;
+}
+
+.profile-div .prof-details h2{
+
+  font-size: 95px;
+}
+
+.profile-div .prof-details .second-p{
+
+  font-size: 55px;
+}
+
+.profile-div .prof-details .third-p{
+
+  font-size: 35px;
+}
+
+
+
+.prof-buttons{
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin: 15px 0px;
+}
+
+
+.prof-buttons button{
+
+  padding: 6px 15px;
+  font-size: 20px;
+  border-radius: 20px;
+}
+
+.prof-buttons .btn-1{
+
+  background-color: #5a189a;
+
+  border: 1px solid #5a189a;
+
+  color: white;
+}
+
+.prof-buttons .btn-2{
+
+  border: 1px solid #5a189a;
+  color: #5a189a;
+  background-color: #e4d9ff;
+}
+
+.icons{
+
+  display: flex;
+  width: 50%;
+  justify-content: space-between;
+
+  margin: 25px 0px;
+}
+
+
+.icons i{
+
+ font-size: 40px;
+
+}
+
+.prof-img{
+
+  display: flex;
+  justify-content: end;
+}
+
+.prof-img img{
+
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  object-fit: fill;
+
+}
+
+section{
+
+  display: flex;
+  justify-content: center;
+}
+
+.skill-section,.project-section,.contact-section{
+
+  width: 85%;
+}
+
+.skill-section h3,.project-section h3{
+
+  text-align: center;
+
+  font-size: 30px;
+}
+
+hr{
+
+  width: 250px;
+  border: 3px solid #5a189a;
+  border-radius: 5px;
+  margin: 10px auto;
+}
+
+.card-section{
+  display: grid;
+  grid-template-columns: 16% 16% 16% 16% 16% 16%;
+  /* gap: 5px; */
+  justify-content: space-between;
+
+  margin:30px 0px ;
+}
+
+.card{
+
+  background-color: #e4d9ff;
+  border-radius: 10px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card img{
+
+  width: 70px;
+  height: 100px;
+  object-fit: fill;
+  margin-bottom: 15px;
+}
+
+.card p{
+
+  font-size: 18px;
+}
+
+#mysql{
+
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.project-card-section{
+
+  display: grid;
+  grid-template-columns: 33% 33% 33%;
+  /* gap: 5px; */
+  justify-content: space-between;
+
+  margin:30px 0px ;
+}
+
+.project-card{
+
+  background-color: #fff;
+  border-radius: 10px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+}
+
+.project-card img{
+  width: 100%;
+  height: 200px;
+  border-radius: 10px 10px 0px 0px;
+  object-fit: fill;
+}
+
+.project-card h4{
+
+  font-size: 20px;
+  margin: 10px 0px;
+}
+
+.project-card p{
+  font-size: 18px;
+  margin: 10px 0px;
+}
+
+.contact-section{
+
+  display: grid;
+  grid-template-columns: 50% 50%;
+
+  margin:30px 0px ;
+ 
+}
+
+.sec{
+
+   background-color: #e4d9ff;
+}
+
+.contact-details hr{
+
+  margin: 10px 0px;
+}
+
+.contact-details ul{
+
+  list-style: none;
+  margin: 25px 0px;
+}
+
+.contact-details p{
+  font-size: 18px;
+}
+
+.contact-details ul li{
+  margin: 10px 0px;
+  font-size: 20px;
+}
+.contact-details ul li span{
+
+  margin-right:25px;
+}
+
+.contact-form{
+
+  background-color: #fff;
+
+
+
+}
+
+.contact-form div{
+
+    flex-direction:  column;
+    margin: 10px 20px;
+}
+
+.contact-form div input , .contact-form div textarea{
+    border: 1px solid #979dac;
+    border-radius: 5px;
+    height: 30px;
+    width: 500px;
+    display: flex;
+    
+}
+
+.contact-form div textarea{
+    height: 150px;
+}
+
+.contact-form form button{
+    background-color: #5a189a;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid #5a189a;
+    padding: 10px 25px;
+    margin: 10px 25px;
+}
+
+footer div{
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer div p{
+    color: #fff;
+    font-size: 25px;
+}
